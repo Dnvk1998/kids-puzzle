@@ -1,0 +1,342 @@
+/* --- Logo Hover Animation --- */
+img[alt="Puzzle Zone Logo"]:hover {
+  filter: drop-shadow(0 0 15px #1cc3cf) brightness(1.5) saturate(1.5);
+  transition: filter 0.3s;
+}
+body.kids-theme {
+  background: linear-gradient(135deg, #18181b 0%, #23232a 100%);
+  color: #ffffff;
+}
+
+body.kids-theme header {
+  background: linear-gradient(90deg, #23232a 60%, #18181b 100%);
+  box-shadow: 0 2px 16px #23232a;
+}
+
+body.kids-theme .prompt-section {
+  background: #23232a;
+  box-shadow: 0 0 10px #23232a;
+}
+
+body.kids-theme .puzzle-card {
+  background: linear-gradient(135deg, #23232a 70%, #18181b 100%);
+  box-shadow: 0 0 16px #23232a;
+}
+
+body.kids-theme .result {
+  background: #23232a;
+  color: #e2e2e7;
+  box-shadow: 0 0 12px #23232a;
+}
+
+body.kids-theme h1,
+body.kids-theme h2,
+body.kids-theme h3 {
+  color: #e2e2e7;
+  text-shadow: 0 0 8px #23232a;
+}
+
+body.kids-theme #kidsZone h2 {
+  color: #a1fd03;
+}
+.website-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.puzzle-zone-rotator {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  transition: transform 0.5s cubic-bezier(0.77, 0.2, 0.05, 1);
+}
+.puzzle-zone-rotator:hover {
+  transform: rotate(360deg);
+}
+.header-btns {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+/* --- General --- */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: radial-gradient(circle at top, #0a0f1f, #000);
+  color: #e0e6f0;
+  min-height: 100vh;
+}
+.logo-title {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.puzzle-logo {
+  box-shadow: 0 0 12px #00f0ff88;
+  border-radius: 3px;
+}
+h1,
+h2,
+h3 {
+  text-align: center;
+  color: #8be9fd;
+  text-shadow: 0 0 8px #00f0ff;
+}
+.app-container {
+  width: 90%;
+  max-width: 800px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* --- Header --- */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+header button {
+  background: transparent;
+  border: 1px solid #8be9fd;
+  color: #8be9fd;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 1rem;
+  font-family: "Segoe UI", sans-serif;
+}
+header button:hover {
+  background: #8be9fd22;
+  transform: scale(1.07);
+  box-shadow: 0 0 8px #00f0ff55;
+}
+
+/* --- Prompt --- */
+.prompt-section {
+  background: #111827;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 10px;
+  box-shadow: 0 0 10px #00f0ff44;
+}
+
+#promptInput {
+  width: 100%;
+  height: 40px;
+  background: #1a2235;
+  border: none;
+  border-radius: 8px;
+  color: #e0e6f0;
+  padding: 10px;
+  resize: none;
+  font-size: 18px;
+}
+
+.btn-group {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+.btn-group button {
+  flex: 1;
+  background: #00f0ff11;
+  border: 1px solid #00f0ff;
+  border-radius: 8px;
+  padding: 8px;
+  color: #00f0ff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 1rem;
+  font-family: "Segoe UI", sans-serif;
+}
+.btn-group button:hover {
+  background: #00f0ff33;
+  transform: scale(1.05);
+  box-shadow: 0 0 8px #00f0ff55;
+}
+
+.result {
+  margin-top: 12px;
+  padding: 10px;
+  background: linear-gradient(90deg, #1e293b 80%, #00f0ff22 100%);
+  border-radius: 10px;
+  box-shadow: 0 0 12px #00f0ff55;
+  font-size: 1.1rem;
+}
+
+/* --- Kids Zone --- */
+#kidsZone {
+  margin-top: 20px;
+}
+
+.puzzle-card {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  box-shadow: 0 0 12px #a59c87aa;
+}
+
+.puzzle-card input {
+  width: 100%;
+  padding: 6px;
+  margin-top: 8px;
+  border-radius: 6px;
+  border: none;
+  background: #222a44;
+  color: #fff;
+  font-size: 1rem;
+  font-family: "Inter", sans-serif;
+}
+
+.puzzle-card button {
+  margin-top: 10px;
+  background: #a5a3a322;
+  border: 1px solid #000000;
+  color: #ffae00;
+  border-radius: 6px;
+  padding: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-family: "Inter", sans-serif;
+}
+.puzzle-card button:hover {
+  background: #ffae0044;
+  transform: scale(1.07);
+  box-shadow: 0 0 8px #ffae00aa;
+}
+
+.answer {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #ffd27f;
+  font-size: 1.08rem;
+  font-family: "Inter", sans-serif;
+}
+
+/* --- History --- */
+
+#historyBox {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 320px;
+  height: 100vh;
+  margin-top: 0;
+  padding: 15px;
+  background: #111827;
+  border-radius: 12px 0 0 12px;
+  box-shadow: -4px 0 16px #00f0ff55;
+  transform: translateX(100%);
+  transition: transform 0.4s cubic-bezier(0.77, 0.2, 0.05, 1);
+  z-index: 1000;
+}
+
+#historyBox.show {
+  transform: translateX(0);
+}
+
+#clearHistory {
+  margin-top: 10px;
+  background: #ff444422;
+  border: 1px solid #ff4444;
+  color: #ff8888;
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+#clearHistory:hover {
+  background: #ff444444;
+}
+
+/* --- Utils --- */
+.hidden {
+  display: none;
+}
+.answer {
+  display: none;
+  margin-top: 8px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  color: #fdfffe;
+  opacity: 0;
+  animation: fadeInGlow 1s ease forwards;
+}
+
+@keyframes fadeInGlow {
+  0% {
+    opacity: 0;
+    text-shadow: none;
+  }
+  50% {
+    opacity: 0.7;
+    text-shadow: 0 0 8px #00ffcc, 0 0 12px #00ffcc;
+  }
+  100% {
+    opacity: 1;
+    text-shadow: 0 0 12px #00ffcc, 0 0 20px #00ffcc;
+  }
+}
+
+/* --- Modern Header --- */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+  background: linear-gradient(90deg, #111827 60%, #8be9fd22 100%);
+  border-radius: 16px;
+  box-shadow: 0 2px 16px #00f0ff22;
+  padding: 12px 24px;
+}
+
+/* --- Modern Puzzle Card --- */
+.puzzle-card {
+  background: linear-gradient(135deg, #1a1f33 70%, #8be9fd22 100%);
+  padding: 18px;
+  border-radius: 16px;
+  margin-bottom: 18px;
+  box-shadow: 0 0 16px #ffae0088;
+  transition: box-shadow 0.3s;
+}
+.puzzle-card:hover {
+  box-shadow: 0 0 24px #ffae00cc, 0 0 8px #00f0ff88;
+}
+
+/* --- Modern Result --- */
+.result {
+  margin-top: 12px;
+  padding: 10px;
+  background: linear-gradient(90deg, #1e293b 80%, #00f0ff22 100%);
+  border-radius: 10px;
+  box-shadow: 0 0 12px #00f0ff55;
+  font-size: 1.1rem;
+}
+
+/* --- Chat Bubble Styles --- */
+.chat-bubble {
+  max-width: 80%;
+  margin: 12px auto;
+  padding: 12px 18px;
+  border-radius: 18px;
+  font-size: 1.1rem;
+  box-shadow: 0 2px 12px #e2e2e7;
+  word-break: break-word;
+}
+.chat-question {
+  background: #00f0ff22;
+  color: #23232a;
+  text-align: left;
+  font-weight: 300;
+}
+.chat-answer {
+  background: #fff;
+  color: #23232a;
+  text-align: left;
+  font-weight: 250;
+}

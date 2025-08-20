@@ -1,0 +1,15 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bgGradient" cx="60" cy="60" r="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffae00"/>
+      <stop offset="100%" stop-color="#00f0ff"/>
+    </radialGradient>
+    <filter id="shadow" x="0" y="0" width="120" height="120" filterUnits="userSpaceOnUse">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#23232a" flood-opacity="0.7"/>
+      <feDropShadow dx="0" dy="0" stdDeviation="4" flood-color="#8be9fd" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="url(#bgGradient)" stroke="#fff" stroke-width="4"/>
+  <text x="60" y="58" text-anchor="middle" font-size="16" fill="#fff" font-family="Arial Black, Arial, sans-serif" font-weight="bold" letter-spacing="2" filter="url(#shadow)">PUZZLE</text>
+  <text x="60" y="80" text-anchor="middle" font-size="16" fill="#fff" font-family="Arial Black, Arial, sans-serif" font-weight="bold" letter-spacing="2" filter="url(#shadow)">ZONE</text>
+</svg>

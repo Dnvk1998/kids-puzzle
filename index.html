@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Puzzle Zone</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <!-- Top bar -->
+      <header>
+        <div class="logo-title">
+          <img
+            src="logo.svg"
+            alt="Puzzle Zone Logo"
+            style="height: 60px; width: 60px; display: block; margin: auto"
+          />
+          <div class="puzzle-zone-rotator">
+            <h1>Puzzle Zone</h1>
+          </div>
+        </div>
+        <div class="header-btns">
+          <button id="kidsModeBtn">Kids Mode</button>
+          <button id="historyBtn" style="margin-left: 8px">History</button>
+        </div>
+      </header>
+
+      <!-- Prompt box -->
+      <section class="prompt-section">
+        <textarea
+          id="promptInput"
+          placeholder="Type your math expression..."
+        ></textarea>
+        <div class="btn-group">
+          <button id="answerBtn">Answer</button>
+          <button id="clearBtn">Clear</button>
+        </div>
+      </section>
+
+      <!-- Kids Zone puzzles -->
+      <section id="kidsZone" class="hidden">
+        <h2>Kids Zone</h2>
+        <div id="puzzleContainer"></div>
+      </section>
+
+      <!-- History panel -->
+      <section id="historyBox" class="hidden">
+        <h3>History</h3>
+        <div id="historyList"></div>
+        <button id="clearHistory">Clear History</button>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
